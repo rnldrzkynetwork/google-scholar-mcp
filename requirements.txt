@@ -1,0 +1,4 @@
+requests
+beautifulsoup4
+mcp<2
+scholarly
